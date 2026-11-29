@@ -16,3 +16,23 @@ h1 {
     color: var(--dourado);
     font-family: serif;
 }
+
+/* cada card de música */
+.card {
+    width: 200px;                       /* largura do conteúdo */
+    padding: 16px;                      /* respiro entre o conteúdo e a borda */
+    border: 1px solid var(--dourado);   /* espessura, estilo e cor */
+    border-radius: 8px;                 /* cantos arredondados */
+    margin: 0 auto;                     /* 0 em cima e embaixo; lados automáticos = centraliza */
+}
+
+/* o quadrado que guarda o lugar da capa */
+.capa {
+    height: 200px;
+    background-color: #444;             /* cinza */
+}
+
+button {
+    background-color: var(--dourado);
+    color: var(--fundo);
+}
