@@ -1,0 +1,18 @@
+/* variáveis: as cores ficam definidas em um lugar só */
+:root {
+    --fundo: #121212;
+    --dourado: #d4af37;
+    --texto: #f0f0f0;
+}
+
+/* a página inteira */
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    text-align: center;
+}
+
+h1 {
+    color: var(--dourado);
+    font-family: serif;
+}

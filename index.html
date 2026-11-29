@@ -2,29 +2,30 @@
 <html lang="pt-BR">
 
 <!-- head: informações sobre a página, para o navegador. Não aparece na tela -->
+
 <head>
-    <!-- charset: faz acentos e ç aparecerem certo -->
-    <meta charset="UTF-8">
-    <!-- viewport: ajusta a página à largura da tela, importante no celular -->
+
+    <meta charset="UTF-8"> <!-- charset: faz acentos e ç aparecerem certo -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- title: o nome que aparece na aba do navegador -->
-    <title>Prefiro Essa</title>
+    <!-- viewport: ajusta a página à largura da tela, importante no celular -->
+    <title>Prefiro Essa</title> <!-- title: o nome que aparece na aba do navegador -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <!-- header: o cabeçalho visível, no topo da página -->
-    <header>
-        <!-- h1: o título principal da página -->
-        <h1>Prefiro Essa</h1>
+    <header> <!-- header: o cabeçalho visível, no topo da página -->
+        <h1>Prefiro Essa</h1> <!-- h1: o título principal da página -->
     </header>
-    <main>
-        <h2>2001</h2>
-        <section class="grade">
-            <article class="card">
-                <div class="capa"></div>
-                <h3>Lugar ao sol</h3>
-                <p>Charlie Brown Jr.</p>
+
+    <main> <!-- main: o conteúdo principal da página -->
+        <h2>2001</h2> <!-- h2: o subtítulo, aqui o ano da rodada -->
+        <section class="grade"> <!-- section: a "prateleira" que agrupa os cards -->
+            <article class="card"> <!-- article: um card, ou seja, uma música completa -->
+                <div class="capa"></div> <!-- div: caixa vazia que guarda o lugar da capa -->
+                <h3>Lugar ao sol</h3> <!-- h3: o título da música -->
+                <p>Charlie Brown Jr.</p> <!-- p: parágrafo com o artista -->
                 <button type="button">Salvar</button>
+                <!-- button: o botão de escolher; type="button" diz que ele não envia formulário -->
             </article>
         </section>
     </main>
