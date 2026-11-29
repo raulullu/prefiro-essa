@@ -23,7 +23,6 @@ h1 {
     padding: 16px;                      /* respiro entre o conteúdo e a borda */
     border: 1px solid var(--dourado);   /* espessura, estilo e cor */
     border-radius: 8px;                 /* cantos arredondados */
-    margin: 0 auto;                     /* 0 em cima e embaixo; lados automáticos = centraliza */
 }
 
 /* o quadrado que guarda o lugar da capa */
@@ -36,3 +35,11 @@ button {
     background-color: var(--dourado);
     color: var(--fundo);
 }
+
+.grade {
+    display: flex;                /* coloca os filhos lado a lado; */              
+    flex-wrap: wrap;              /* desce para a linha de baixo quando não cabe; */
+    justify-content: center;      /* centraliza na horizontal; */
+    gap: 15px;                    /* é o espaço entre os cards */
+}
+
